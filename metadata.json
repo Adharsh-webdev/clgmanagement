@@ -1,0 +1,8 @@
+{
+  "name": "EduNexus CMS",
+  "description": "A comprehensive 5-role College Management System featuring high-level analytics, department task management, automated attendance, and real-time AI insights for administrators and academic heads.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
